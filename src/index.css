@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  
+  --color-porcelain: #F7F3EC;
+  --color-porcelain-light: #FFFFFF;
+  --color-porcelain-dark: #EBE5D9;
+  
+  --color-navy: #1D2B39;
+  --color-navy-light: #2A3D50;
+  --color-navy-dark: #141F2B;
+  
+  --color-amber: #E0A83E;
+  --color-amber-hover: #C8932C;
+  --color-amber-light: #FBF0D8;
+  
+  --color-sage: #7C9A82;
+  --color-sage-light: #EBF0EC;
+  --color-sage-dark: #5F7A65;
+}
+
+/* Custom ticket perforation utilities */
+.ticket-edge-cutout-left {
+  position: absolute;
+  left: -12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  box-shadow: inset -2px 0 3px rgba(0,0,0,0.06);
+}
+
+.ticket-edge-cutout-right {
+  position: absolute;
+  right: -12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  box-shadow: inset 2px 0 3px rgba(0,0,0,0.06);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F3EC;
+}
+::-webkit-scrollbar-thumb {
+  background: #7C9A82;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5F7A65;
+}

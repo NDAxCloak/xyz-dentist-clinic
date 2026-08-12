@@ -1,0 +1,6 @@
+{
+  "name": "Oak & Linden Dental - Dr. Elena Vance, DDS",
+  "description": "Single-page marketing website for Dr. Elena Vance, a solo-practice dentist offering boutique, personal, one-on-one dental care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
